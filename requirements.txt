@@ -1,0 +1,12 @@
+# Root requirements — installs backend/requirements.txt
+-r backend/requirements.txt
+
+# First-time setup (Windows):
+#   .\setup.ps1
+#
+# Documentation:
+#   HOW_TO_USE.md   — beginner runbook (setup, Redis, FFmpeg, troubleshooting)
+#   README.md       — overview, API, project structure
+#   RUN.md          — quick Windows commands
+#   ARCHITECTURE.md — modules, data flow, boundary refiner
+#   PROMPTS.md      — ANALYSIS_PROMPT & TRANSLATE_PROMPT

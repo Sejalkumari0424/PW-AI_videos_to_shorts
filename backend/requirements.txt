@@ -1,0 +1,47 @@
+# =============================================================================
+# YouTube Shorts Generator — Python dependencies
+# Install from repo root:  pip install -r requirements.txt
+# Or:                       .\setup.ps1
+# =============================================================================
+
+# --- Web API ---
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-multipart>=0.0.6
+aiofiles>=23.2.0
+httpx>=0.26.0
+
+# --- Jobs & optional background workers ---
+redis>=5.0.0
+celery>=5.3.0
+
+# --- Logging ---
+python-json-logger>=2.0.7
+
+# --- AI (educational ANALYSIS_PROMPT + caption TRANSLATE_PROMPT) ---
+google-generativeai>=0.8.0
+deep-translator>=1.11.4
+
+# --- Transcript & download ---
+yt-dlp>=2024.4.0
+faster-whisper>=1.0.0
+
+# --- Video processing (9:16, face tracking, burned captions) ---
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+mediapipe>=0.10.9
+moviepy>=1.0.3
+
+# --- Streamlit UI (.\run.ps1) ---
+streamlit>=1.32.0
+
+# --- PostgreSQL ORM (optional — Docker only; live jobs use Redis) ---
+# REMOVED: Not used in this project. Jobs use Redis only.
+# sqlalchemy>=2.0.0
+# asyncpg>=0.29.0
+
+# --- Dev / tests (optional) ---
+# pip install pytest
+# pytest>=8.0.0
