@@ -73,7 +73,6 @@ tests/                 test_chunking.py, test_clip_boundary.py
 run-api.ps1            FastAPI :8080
 run.ps1                Streamlit :8501
 setup.ps1              venv + deps + face models
-cookies.txt            YouTube session cookies (required for video download)
 ```
 
 ## Quick start (Windows)
